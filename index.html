@@ -31,7 +31,7 @@
 
 .sitehead nav a{min-height:44px;display:flex;align-items:center}.out a{min-height:44px;justify-content:center}@media(max-width:380px){.sitehead{gap:12px;flex-wrap:wrap;height:auto;padding:16px 0}.sitehead nav{gap:20px}}
 .room-directory{border-top:1px solid var(--line);padding:18px 0;margin-top:12px}.room-directory summary{cursor:pointer;min-height:44px;padding:10px 0;font-size:14px}.room-directory summary:focus-visible{outline:2px solid #c13e65;outline-offset:5px}.room-directory .out{gap:14px 28px;margin:10px 0 18px}
-</style>
+.room-filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}.room-filters[hidden],.grp[hidden]{display:none}.room-filters button{padding:10px 16px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;min-height:44px}.room-filters button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}.doors{margin-bottom:64px}.rooms .out{gap:16px 25px}</style>
 </head>
 <body>
 <a class="skip" href="#rooms">作品一覧へ</a>
@@ -44,48 +44,10 @@
 </section>
 <section class="doors" aria-label="三つの入口">
 <a class="door" href="/uta/"><small>01 / LISTEN</small><span class="arrow" aria-hidden="true">↗</span><h2>うたう。</h2><p>曲と歌詞と、規則が描いた映像。<br>ひゅーまんの音楽を、ここから。</p><span class="tag">MUSIC &amp; VIDEO</span></a>
-<div class="door"><small>02 / RELEASES</small><h2>おんげん。</h2><p>配信で聴く。手元に置く。</p><div class="release-links"><a href="https://hyperfollow.com/hyumansong" target="_blank" rel="noopener">音源一覧へ ↗</a></div><span class="tag">STREAMING &amp; DOWNLOAD</span></div>
-<a class="door" href="/tataku/"><small>03 / PLAY</small><span class="arrow" aria-hidden="true">↗</span><h2>たたく。</h2><p>ひゅーまんの曲を16に切って、たたく。<br>好きな順番で、音であそぶ。</p><span class="tag">SAMPLER / 16 PADS</span></a>
+<a class="door" href="/uta/#films"><small>02 / WATCH</small><span class="arrow" aria-hidden="true">↗</span><h2>みる。</h2><p>音楽と、小さな物語。<br>この場所で楽しめるミュージックビデオ。</p><span class="tag">MUSIC FILMS</span></a>
+<a class="door" href="#rooms"><small>03 / PLAY</small><span class="arrow" aria-hidden="true">↗</span><h2>あそぶ。</h2><p>音を鳴らす。規則を動かす。<br>気になる世界に触れてみる。</p><span class="tag">SOUND &amp; LITTLE WORLDS</span></a>
 </section>
-<section id="rooms" aria-labelledby="rooms-title"><div class="section-title"><h2 id="rooms-title">小さな世界で、あそぶ。</h2><p>気になるところから、どうぞ。</p></div><div class="rooms"><article class="grp"><div class="roomhead"><span>01</span><h3>いきものの規則</h3></div><p class="rule">色を踏んで歩く蟻。となりの数で生まれる、小さないのち。<br><b>それぞれの規則から、いろんな子が出てきます。</b></p><div class="out"><a href="/ant/"><span class="jp">ひとり</span><span class="en">/ant/</span></a>
-<a href="/both/"><span class="jp">ふたり</span><span class="en">/both/</span></a>
-<a href="/life/"><span class="jp">いきる</span><span class="en">/life/</span></a>
-<a href="/toad/"><span class="jp">かえる</span><span class="en">/toad/</span></a></div></article>
-<article class="grp"><div class="roomhead"><span>02</span><h3>火のそばに</h3></div><p class="rule">ずっと眺める火と、薪をくべて育てる火。<br><b>静かな夜にも、おやつの時間にも。</b></p><div class="out"><a href="/moeru/"><span class="jp">もえる</span><span class="en">/moeru/</span></a>
-<a href="/kuberu/"><span class="jp">くべる</span><span class="en">/kuberu/</span></a></div></article>
-<article class="grp"><div class="roomhead"><span>03</span><h3>音であそぶ</h3></div><p class="rule">ひもをはじく。規則を重ねる。できた音を持ち帰る。<br><b>ひとつの音から、自分の曲へ。</b></p><div class="out"><a href="/furueru/"><span class="jp">ふるえる</span><span class="en">/furueru/</span></a>
-<a href="/daw/"><span class="jp">ならす</span><span class="en">/daw/</span></a>
-<a href="/fly/"><span class="jp">なかせる</span><span class="en">/fly/</span></a>
-<a href="/narasareru/"><span class="jp">ならされる</span><span class="en">/narasareru/</span></a>
-
-<a href="/kazaru/"><span class="jp">かざる</span><span class="en">/kazaru/</span></a></div></article>
-<article class="grp"><div class="roomhead"><span>04</span><h3>数と、計算の行き先</h3></div><p class="rule">1へ帰る数。テープを歩く子。<br><b>帰れる？　止まれる？　その先を見にいく。</b></p><div class="out"><a href="/collatz/"><span class="jp">1にかえる</span><span class="en">/collatz/</span></a>
-<a href="/halt/"><span class="jp">とまる</span><span class="en">/halt/</span></a>
-<a href="/model/"><span class="jp">そろう</span><span class="en">/model/</span></a>
-</div></article>
-<article class="grp"><div class="roomhead"><span>05</span><h3>七つの日</h3></div><p class="rule">息を吹くと、割れる。分けて、名づけて、夕となり、朝となる。<br><b>創世記1章を、分岐で読む。</b></p><div class="out"><a href="/wakeru/"><span class="jp">わける</span><span class="en">/wakeru/</span></a></div></article>
-<article class="grp"><div class="roomhead"><span>06</span><h3>絵を眺める、持ち帰る</h3></div><p class="rule">規則が描いた、一枚のかたち。<br><b>眺めたり、自分の手元へ写したり。</b></p><div class="out">
-<a href="/still/"><span class="jp">とまってる</span><span class="en">/still/</span></a>
-</div></article>
-<article class="grp"><div class="roomhead"><span>07</span><h3>光と、小さな宇宙</h3></div><p class="rule">ふたつの瞬間。そのあいだにひらく、光の境界。<br><b>もし、この量子重力の提案が正しかったら。</b></p><div class="out"><a href="/todoku/"><span class="jp">とどく</span><span class="en">/todoku/</span></a></div></article></div></section>
-<details class="room-directory">
-<summary>ほかの部屋も、ひらく</summary>
-<div class="out">
-<a href="/play/"><span class="jp">かなでる</span><span class="en">/play/</span></a>
-<a href="/loop/"><span class="jp">まわす</span><span class="en">/loop/</span></a>
-<a href="/chop/"><span class="jp">きざむ</span><span class="en">/chop/</span></a>
-<a href="/midi/"><span class="jp">かきだす</span><span class="en">/midi/</span></a>
-<a href="/read/"><span class="jp">よむ</span><span class="en">/read/</span></a>
-<a href="/count/"><span class="jp">かぞえる</span><span class="en">/count/</span></a>
-<a href="/liar/"><span class="jp">うそつき</span><span class="en">/liar/</span></a>
-<a href="/burn/"><span class="jp">そろう</span><span class="en">/burn/</span></a>
-<a href="/matsu/"><span class="jp">まつ</span><span class="en">/matsu/</span></a>
-<a href="/tsuriai/"><span class="jp">つりあい</span><span class="en">/tsuriai/</span></a>
-<a href="/yuzuru/"><span class="jp">ゆずる</span><span class="en">/yuzuru/</span></a>
-<a href="/canvas/"><span class="jp">うつす</span><span class="en">/canvas/</span></a>
-<a href="/film/"><span class="jp">うごく</span><span class="en">/film/</span></a>
-</div>
-</details>
+<section id="rooms" aria-labelledby="rooms-title"><div class="section-title"><h2 id="rooms-title">小さな世界の、案内所。</h2><p>やってみたいことから、探せます。</p></div><div class="room-filters" hidden aria-label="作品の種類"><button type="button" data-filter="all" aria-pressed="true">すべて</button><button type="button" data-filter="sound" aria-pressed="false">音をつくる</button><button type="button" data-filter="living" aria-pressed="false">いきものと、火</button><button type="button" data-filter="rules" aria-pressed="false">数と、小さな宇宙</button><button type="button" data-filter="pictures" aria-pressed="false">絵と、物語</button></div><div class="rooms"><article class="grp" data-category="sound"><div class="roomhead"><span>01</span><h3>音をつくる</h3></div><p class="rule">ひとつの音から、自分の曲へ。</p><div class="out"><a href="/furueru/"><span class="jp">ふるえる</span><span class="en">/furueru/</span></a><a href="/daw/"><span class="jp">ならす</span><span class="en">/daw/</span></a><a href="/fly/"><span class="jp">なかせる</span><span class="en">/fly/</span></a><a href="/narasareru/"><span class="jp">ならされる</span><span class="en">/narasareru/</span></a><a href="/kazaru/"><span class="jp">かざる</span><span class="en">/kazaru/</span></a><a href="/play/"><span class="jp">かなでる</span><span class="en">/play/</span></a><a href="/loop/"><span class="jp">まわす</span><span class="en">/loop/</span></a><a href="/chop/"><span class="jp">きざむ</span><span class="en">/chop/</span></a><a href="/midi/"><span class="jp">かきだす</span><span class="en">/midi/</span></a></div></article><article class="grp" data-category="living"><div class="roomhead"><span>02</span><h3>いきものと、火</h3></div><p class="rule">歩く、育つ、燃える。変化を眺める。</p><div class="out"><a href="/ant/"><span class="jp">ひとり</span><span class="en">/ant/</span></a><a href="/both/"><span class="jp">ふたり</span><span class="en">/both/</span></a><a href="/life/"><span class="jp">いきる</span><span class="en">/life/</span></a><a href="/toad/"><span class="jp">かえる</span><span class="en">/toad/</span></a><a href="/moeru/"><span class="jp">もえる</span><span class="en">/moeru/</span></a><a href="/kuberu/"><span class="jp">くべる</span><span class="en">/kuberu/</span></a></div></article><article class="grp" data-category="rules"><div class="roomhead"><span>03</span><h3>数と、小さな宇宙</h3></div><p class="rule">数を動かし、規則の先を見にいく。</p><div class="out"><a href="/collatz/"><span class="jp">1にかえる</span><span class="en">/collatz/</span></a><a href="/halt/"><span class="jp">とまる</span><span class="en">/halt/</span></a><a href="/model/"><span class="jp">そろう</span><span class="en">/model/</span></a><a href="/todoku/"><span class="jp">とどく</span><span class="en">/todoku/</span></a><a href="/read/"><span class="jp">よむ</span><span class="en">/read/</span></a><a href="/count/"><span class="jp">かぞえる</span><span class="en">/count/</span></a><a href="/liar/"><span class="jp">うそつき</span><span class="en">/liar/</span></a><a href="/burn/"><span class="jp">そろう</span><span class="en">/burn/</span></a><a href="/matsu/"><span class="jp">まつ</span><span class="en">/matsu/</span></a><a href="/tsuriai/"><span class="jp">つりあい</span><span class="en">/tsuriai/</span></a><a href="/yuzuru/"><span class="jp">ゆずる</span><span class="en">/yuzuru/</span></a></div></article><article class="grp" data-category="pictures"><div class="roomhead"><span>04</span><h3>絵と、物語</h3></div><p class="rule">かたちを眺め、物語をたどる。</p><div class="out"><a href="/still/"><span class="jp">とまってる</span><span class="en">/still/</span></a><a href="/wakeru/"><span class="jp">わける</span><span class="en">/wakeru/</span></a><a href="/canvas/"><span class="jp">うつす</span><span class="en">/canvas/</span></a><a href="/film/"><span class="jp">うごく</span><span class="en">/film/</span></a></div></article></div></section>
 <div class="closing"><p>規則を先に。<br>その先にあるものは、見にいく。</p><a href="https://www.youtube.com/@hyumancom" target="_blank" rel="noopener">まだ、うごいてます。YouTube ↗</a></div>
 </main><footer><span>ひゅーまん / hyu-man</span><div><a href="https://vicugna.booth.pm/items/8848214" target="_blank" rel="noopener">both ↗</a><a href="/uta/#sora">作品の保存について</a></div></footer>
 </div>
@@ -209,5 +171,5 @@
   }
 })();
 </script>
-</body>
+<script>document.querySelector(".room-filters").hidden=false;document.querySelectorAll("[data-filter]").forEach(button=>button.addEventListener("click",()=>{document.querySelectorAll("[data-filter]").forEach(b=>b.setAttribute("aria-pressed",String(b===button)));document.querySelectorAll("[data-category]").forEach(g=>g.hidden=button.dataset.filter!=="all"&&g.dataset.category!==button.dataset.filter);}));</script></body>
 </html>
